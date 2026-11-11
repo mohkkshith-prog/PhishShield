@@ -1,0 +1,57 @@
+================================================================================
+  PHISHSHIELD TEST SAMPLES CATALOGUE (READY TO COPY & PASTE)
+  Use these samples to test PhishShieldApp and demonstrate it to faculty
+================================================================================
+
+================================================================================
+CATEGORY 1: HIGH RISK PHISHING & SCAM SAMPLES (Expected: RED / Score >= 60)
+================================================================================
+
+[SAMPLE 1: Electricity Power Cut Threat (Score: 100/100 - RED)]
+URGENT NOTICE: Dear consumer, your electricity will be disconnected tonight at 9:30 PM from the power station due to unpaid previous month bill. Please call officer urgently at 9876543210 or update your payment details immediately via http://bit.ly/bescom-bill-pay.xyz
+
+[SAMPLE 2: CBI Digital Arrest Extortion (Score: 95/100 - RED)]
+OFFICIAL SUMMONS: You are placed under digital arrest by the CBI and Mumbai Police cyber crime branch regarding an illegal parcel seized at customs. Immediate action required. Call officer urgently or verify your legal clearance at http://cbi-investigation-portal.top
+
+[SAMPLE 3: SBI / HDFC Bank KYC Suspension (Score: 80/100 - RED)]
+Dear Customer, Your State Bank account will be blocked within 24 hours because your KYC suspended status was not cleared. Please complete your PAN card update to avoid penalty via http://tinyurl.com/sbi-kyc-mandate.icu
+
+[SAMPLE 4: Work-from-Home Telegram Task Scam (Score: 80/100 - RED)]
+Congratulations you won selection for a VIP part-time job 5000 daily working from home! Complete simple telegram task and earn guaranteed income. Click here to claim your bonus: http://bit.ly/daily-earning-tasks.club
+
+[SAMPLE 5: Income Tax Refund Phishing (Score: 75/100 - RED)]
+Income Tax Dept: Your tax refund approved click here to transfer Rs 24,500 directly into your bank account. Immediate action required before expiry: http://incometax-refund-gov.xyz
+
+[SAMPLE 6: Malicious APK File Disguised as Courier (Score: 70/100 - RED)]
+India Post: Your package could not be delivered due to incorrect house number. Download our official apk file to update your delivery address: http://cutt.ly/india-post-tracking.buzz
+
+
+================================================================================
+CATEGORY 2: MODERATE CAUTION SAMPLES (Expected: ORANGE / Score 30 - 59)
+================================================================================
+
+[SAMPLE 7: Hidden Destination Link Shortener Only (Score: 25/100 -> add 1 keyword = 45/100 - ORANGE)]
+Hey, check out the presentation slides for our seminar tomorrow. Immediate action required to review your allotted slides before submission: http://bit.ly/cs-seminar-slides
+
+[SAMPLE 8: High-Risk Domain Extension Without Threat Words (Score: 40/100 - ORANGE)]
+Your cloud account backup storage is reaching 90% capacity. You may upgrade your plan at http://cloud-storage-pro.xyz
+
+[SAMPLE 9: Banking Notice with Hidden Shortener (Score: 50/100 - ORANGE)]
+Important: Please verify your registered contact number with your bank branch at http://is.gd/bank-contact-verify
+
+
+================================================================================
+CATEGORY 3: SAFE & BENIGN ROUTINE TEXT (Expected: GREEN / Score < 30)
+================================================================================
+
+[SAMPLE 10: Routine College Announcement (Score: 0/100 - GREEN)]
+Good morning students, the VTU practical lab internal evaluation for Data Structures and Operating Systems will commence this Friday at 9:00 AM. Please ensure your lab journals are signed by your respective faculty guide.
+
+[SAMPLE 11: Genuine Amazon Delivery Notification (Score: 0/100 - GREEN)]
+Your package with order #402-9182371-1029384 containing Computer Networking 8th Edition has been dispatched and will arrive by 5 PM today. Track at https://www.amazon.in/dp/B08N5WRWNW
+
+[SAMPLE 12: Placement Portal Link (Tokenization Fix: Score: 15/100 - GREEN)]
+Dear students, register for upcoming campus placement recruitment drives before deadline on https://app.joinsuperset.com/launchpad
+
+[SAMPLE 13: Government Portal (Institutional Credential Fix: Score: 0/100 - GREEN)]
+https://vahan.parivahan.gov.in/nrservices/faces/user/citizen/citizenlogin.xhtml
